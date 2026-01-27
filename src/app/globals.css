@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #1f1f1f;
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.calculator {
+  display: grid;
+  grid-template-rows: 22% 78%;
+  height: 100vh;
+  width: 100vw;
+}
+
+
+.display {
+  background: #1c1c1c;
+  padding: 25px 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: white;
+}
+
+.history {
+  font-size: 26px;
+  opacity: .6;
+  margin-bottom: 10px;
+}
+
+.output {
+  font-size: 76px;
+  font-weight: 300;
+}
+
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 12px;
+  padding: 25px 35px;
+  background: #2a2a2a;
+}
+
+.btn {
+  background: #3a3a3a;
+  border: none;
+  border-radius: 6px;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  transition: .15s;
+}
+
+.btn:hover {
+  background: #4c4c4c;
+}
+
+.fn {
+  background: #4a4a4a;
+}
+
+.fn:hover {
+  background: #5a5a5a;
+}
+
+.op {
+  background: #313c5f;
+}
+
+.op:hover {
+  background: #3e4c7f;
+}
+
+.equal {
+  background: #0067c0;
+}
+
+.equal:hover {
+  background: #0054a0;
+}
